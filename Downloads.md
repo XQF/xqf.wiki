@@ -16,7 +16,7 @@ Arch Linux User Repository provides two build scripts for XQF:
 * https://aur.archlinux.org/packages/xqf
 * https://aur.archlinux.org/packages/xqf-git
 
-Source Code
+Source code
 -----------
 
 Tarballs can be downloaded right from the release page:
