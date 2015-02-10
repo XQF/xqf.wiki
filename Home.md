@@ -22,3 +22,4 @@ Useful links
 * Online translation tool: [transifex.com/projects/p/xqf](https://www.transifex.com/projects/p/xqf/)
 * Continuous integration tool: [travis-ci.org/XQF/xqf](https://travis-ci.org/XQF/xqf)
 * Historical archives: [sf.net/p/xqf](https://sourceforge.net/projects/xqf/) _(previously published files, old SVN repository, and old ticket list)_
+* QStat, the tool on which XQF is based: [github.com/multiplay/qstat](https://github.com/multiplay/qstat)
