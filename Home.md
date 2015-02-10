@@ -9,7 +9,7 @@ Useful pages
 * [[How to build]]
 * [[How to contribute]]
 * [[Coding guidelines]]
-* [[Authors]]
+* [[Contributors]]
 
 Useful links
 ------------
