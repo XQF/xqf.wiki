@@ -1,4 +1,4 @@
-Get the source code (see [[Downloads]]), for example with git:
+Get the source code (see [[Downloads]]), for example using ``git``:
 
 ```sh
 git clone https://github.com/XQF/xqf.git
