@@ -6,7 +6,7 @@ Useful pages
 ------------
 
 * [[Downloads]]
-* [[How to build XQF]]
+* [[How to build]]
 * [[How to contribute]]
 * [[Coding guidelines]]
 * [[Authors]]
