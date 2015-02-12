@@ -59,6 +59,7 @@ Translators
   - Michel Briand [:email:](mailto:michelbriand@free.fr)
   - François Perichon
 * **German**
+  - IR4 [:email:](mailto:gutzu@gmx.ch) [:octocat:](http://github.com/IR4T4)
   - Ludwig Nussel [:email:](mailto:ludwig.nussel@suse.de) [:octocat:](http://github.com/lnussel) [:dizzy:](http://sf.net/u/l-n)
 * **Polish**
   - Miłosz Kosobucki [:email:](mailto:mikomek@poczta.onet.pl)
