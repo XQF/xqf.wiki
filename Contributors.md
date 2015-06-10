@@ -18,7 +18,7 @@ Contributors
 ------------
 
 * Zack Middleton [:email:](mailto:zturtleman@gmail.com) [:octocat:](http://github.com/zturtleman) [:dizzy:](http://sf.net/u/zturtleman) _(Uncountable server query fixes, compilation fix, Travis support)_
-* Artem Vorotnikov [:email:](mailto:artem@vorotnikov.me) [:octocat:](http://github.com/skybon) _(Source cleaning, Transifex port)_
+* Artem Vorotnikov [:email:](mailto:artem@vorotnikov.me) [:octocat:](http://github.com/skybon) _(Source cleaning, GTK2 improvement, Transifex port)_
 * Arnaud Bonatti [:email:](mailto:arnaud.bonatti@gmail.com) [:octocat:](http://github.com/Obsidien) _(GtkBuilder port)_
 * Jochen Baier [:email:](mailto:email@jochen-baier.de) _(GeoIP, map and server filtering, GTK2 improvement)_
 * Witold Piłat [:email:](mailto:witold.pilat@gmail.com) [:octocat:](http://github.com/aufau) _(Jedi Outcast support improvement)_
