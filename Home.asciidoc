@@ -5,9 +5,9 @@ XQF is a server browser and launcher for games using http://en.wikipedia.org/wik
 == Useful pages
 
 * link:Downloads[]
-* link:How to build[]
-* link:How to contribute[]
-* link:Coding guidelines[]
+* link:How-to-build[How to build]
+* link:How-to-contribute[How to contribute]
+* link:Coding-guidelines[Coding guidelines]
 * link:Contributors[]
 
 == Useful links
