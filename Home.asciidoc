@@ -1,0 +1,29 @@
+image::https://github.com/XQF/xqf/blob/master/pixmaps/128x128/xqf.png["XQF logo"]
+
+XQF is a server browser and launcher for games using http://en.wikipedia.org/wiki/Id_Tech[id Tech], http://en.wikipedia.org/wiki/Unreal_Engine[Unreal engines] and derivatives. It uses the http://gtk.org[GTK+] toolkit. XQF is a front-end to https://github.com/multiplay/qstat[QStat], a program by Steve Jankowski. This program is distributed under the terms of the GNU General Public License.
+
+== Useful pages
+
+* [[Downloads]]
+* [[How to build]]
+* [[How to contribute]]
+* [[Coding guidelines]]
+* [[Contributors]]
+
+== Useful links
+
+* Pages
+  - Current home page: http://linuxgames.com/xqf
+  - XQF Wiki: https://github.com/XQF/xqf/wiki
+* Chat rooms
+  - Mail list: https://sourceforge.net/p/xqf/mailman
+  - IRC Channel: irc://chat.freenode.net/xqf[#xqf@Freenode]
+  - XMPP Conference: xmpp://xqf@conference.jabber.ru?join[xqf@conference.jabber.ru]
+* Files
+  - Source code repository: https://github.com/XQF/xqf _(up to date Git repository)_
+  - Released tarballs: https://github.com/XQF/xqf/releases
+* Tools
+  - Online translation tool: https://transifex.com/projects/p/xqf
+  - Continuous integration tool: https://travis-ci.org/XQF/xqf
+* Historical archives:
+  - Former project home: https://sourceforge.net/projects/xqf _(previously published files, old SVN repository, and old ticket list)_
