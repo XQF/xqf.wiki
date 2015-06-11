@@ -18,7 +18,7 @@ XQF is a server browser and launcher for games using http://en.wikipedia.org/wik
 * Chat rooms
   - Mail list: https://sourceforge.net/p/xqf/mailman
   - IRC Channel: irc://chat.freenode.net/xqf[#xqf@Freenode]
-  - XMPP Conference: link:"xmpp://xqf@conference.jabber.ru?join"[xqf@conference.jabber.ru]
+  - XMPP Conference: link:xmpp://xqf@conference.jabber.ru[xqf@conference.jabber.ru]
 * Files
   - Source code repository: https://github.com/XQF/xqf _(up to date Git repository)_
   - Released tarballs: https://github.com/XQF/xqf/releases
