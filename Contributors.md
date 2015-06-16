@@ -1,5 +1,5 @@
-Author
-------
+Creator
+-------
 
 * Roman Pozlevich [:email:](mailto:roma@botik.ru) [:dizzy:](http://sf.net/u/roma)
 
