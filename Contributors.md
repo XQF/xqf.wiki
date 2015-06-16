@@ -32,11 +32,14 @@ Contributors
 * Alexander Hambalgo [:email:](mailto:balgo@users.sf.net) [:dizzy:](http://sf.net/u/balgo) _(Urban Terror support)_
 * Philipp Thomasi _(Compilation fix, PPC issues)_
 * Ozkan Sezer [:email:](mailto:sezero@users.sf.net) [:dizzy:](http://sf.net/u/sezero) _(HeXenWorld master server support, rcon improvement)_
-* Jorge Hodge [:email:](mailto:jhodge@users.sf.net) [:dizzy:](http://sf.net/u/jhodge) _(Quakeworld rcon improvementin unprintable character handling)_
+* Jorge Hodge [:email:](mailto:jhodge@users.sf.net) [:dizzy:](http://sf.net/u/jhodge) _(Quakeworld rcon improvement in unprintable character handling)_
 * Steffen Pankratz [:email:](mailto:krat00@users.sf.net) _(TrueCombat:Elite game types, and many reports)_
+* Thomas Zajic [:email:](mailto:zlatk0@users.sf.net) _(Compilation fix)_
+* Niklas Paulsson [:email:](niklas@student.adb.gu.se) _(Solaris 2.6 port)_
+* Daniel O'Connor [:email:](doconnor@gsoft.com.au) _(FreeBSD port)_
+* Pete Toscano [:email:](pete@bubba.psi.com) _(Initial DNS support)_
 * Jason Santos _(Quake Ⅲ Arena Excessive plus gametypes)_
 * Matze Braun _(netPanzer support, Counter Strike issue report)_
-* Thomas Zajic [:email:](mailto:zlatk0@users.sf.net) _(Compilation fix)_
 * Andreas Schneider _(UT2004 support improvementi, and many rcon issue reports)_
 * Ben Winslow _(RTCW and Wolf:ET game types, OS/CPU statistic improvement)_
 * Florian Riepler _(America's Army support)_
@@ -98,6 +101,8 @@ Special thanks _(report, review, idea, help…)_
 * Michael Prager [:email:](mailto:michaelprager@users.sf.net) [:dizzy:](http://sf.net/u/michaelprager) _(Suggestion for private client display)_
 * Pierre Pronchery [:email:](mailto:khorben@users.sf.net) [:dizzy:](http://sf.net/u/khorben) _(Compilation issue report)_
 * Thunfisch [:email:](mailto:thunfisch@users.sf.net) [:dizzy:](http://sf.net/u/thunfisch) _(Server list crash report)_
+* Max Kovalenko [:email:](madmax@botik.ru) _(Extensive testing, ideas)_
+* Heinrich Langos [:email:](heinrich@zaphod.wh9.tu-dresden.de) _(Ideas, testing, mirror site)_
 * Tomasz Kalkosiński _(Warsow team color suggestion)_
 * Wiesław Młynarski _(Soldier of Fortune 2 issue report)_
 * Gonzalo Nemmi _(Quake 4 clan tag issue report)_
