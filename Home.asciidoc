@@ -13,7 +13,7 @@ XQF is a server browser and launcher for games using http://en.wikipedia.org/wik
 == Useful links
 
 * Pages
-  - Current home page: http://linuxgames.com/xqf
+  - Current home page: http://xqf.github.io
   - XQF Wiki: https://github.com/XQF/xqf/wiki
 * Chat rooms
   - Mail list: https://sourceforge.net/p/xqf/mailman
@@ -25,5 +25,6 @@ XQF is a server browser and launcher for games using http://en.wikipedia.org/wik
 * Tools
   - Online translation tool: https://transifex.com/projects/p/xqf
   - Continuous integration tool: https://travis-ci.org/XQF/xqf
-* Historical archives:
+* Historical pages:
+  - Former home page: http://linuxgames.com/xqf
   - Former project home: https://sourceforge.net/projects/xqf _(previously published files, old SVN repository, and old ticket list)_
