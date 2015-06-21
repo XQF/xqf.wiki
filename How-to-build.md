@@ -1,4 +1,4 @@
-## Get the source
+## Get the XQF's source code
 
 Get the source code (see [[Downloads]]), for example using ``git``:
 
@@ -24,7 +24,7 @@ cmake ..
 
 _Note: If you are running Debian or Ubuntu, use `cmake -DWITH_QSTAT=/usr/bin/quakestat -DCMAKE_INSTALL_PREFIX=/usr ..`_
 
-## Build
+## Build XQF
 
 ```sh
 make
@@ -32,7 +32,7 @@ make
 
 _Note: If you want to cross compile XQF (for example compile XQF for arm from an x86 box), you must compile `gamesxml2xc` for your x86 box first to be able to generate the `games.c` file first. When your `build/games.c` file is generated from `src/games.xml`, just use `make` to compile `xqf`._
 
-## Install
+## Install XQF
 
 ```sh
 make install
