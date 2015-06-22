@@ -89,7 +89,7 @@ Packagers
 Special thanks _(report, review, idea, help…)_
 ----------------------------------------------
 
-* Xylemon [:email:](mailto:xylem2020(ad)gmail.com) [:octocat:](https://github.com/Xylemon) _(WON master server)_
+* Gethyn ThomasQuail [:email:](mailto:xylem2020(ad)gmail.com) [:octocat:](https://github.com/Xylemon) _(WON master server)_
 * Chris Vine [:email:](mailto:chris(ad)cvine.freeserve.co.uk) _(Help on port to GIO)_
 * Timothée Besset [:email:](mailto:ttimo(ad)ttimo.net) [:octocat:](http://github.com/TTimo) [:dizzy:](http://sf.net/u/ttimo) _(Help on Quake 4 support, and some Doom 3 reports and suggestions)_
 * Martin Petříček [:email:](mailto:bilboq(ad)users.sf.net) [:dizzy:](http://sf.net/u/bilboq) _(Cursor navigation issue report)_
