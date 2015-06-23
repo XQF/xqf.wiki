@@ -17,7 +17,7 @@ void function (void) {
  ⇨gchar character;␣␣* here */
 
  ⇨while (test) {
- ⇨ ⇨do_something();
+␣␣ ⇨do_something();
  ⇨}
 }
 ```
