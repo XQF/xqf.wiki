@@ -30,7 +30,7 @@ _Note: If you are running Debian or Ubuntu, use `cmake -DWITH_QSTAT=/usr/bin/qua
 make
 ```
 
-_Note: If you want to cross compile XQF (for example compile XQF for arm from an x86 box), you must compile `gamesxml2xc` for your x86 box first to be able to generate the `games.c` file first. When your `build/games.c` file is generated from `src/games.xml`, just use `make` to compile `xqf`._
+_Note: If you want to cross compile XQF (for example to compile XQF for arm from an x86 box), you must compile `gamesxml2xc` for your build computer first to be able to generate the `games.c` file first. When your `build/games.c` file is generated from `src/games.xml`, just use `make` to compile `xqf` for your foreign architecture._
 
 ## Install XQF
 
