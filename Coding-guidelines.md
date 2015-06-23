@@ -244,4 +244,6 @@ All the bad examples presented here were real before a large clean-up was done. 
 
 All the code does not currently follow these guidelines, if you change something in the code and if this part does not follow these guidelines, do not hesitate to fix the appearance too.
 
+Rules are made for humans.
+
 Rules are not absolute.
