@@ -54,7 +54,7 @@ _Good:_
 Please put the opening left brace at the end of the previous line.  
 Never write a ``for``, ``while``, ``if``, and ``else`` block without braces.  
 Never write a ``for``, ``while``, ``if``, ``else`` block in only one line.
-If a for statement has an empty block, please write a block with a comment in the empty block.
+If a for statement has an empty block, please write a block with a comment in the empty block explaining the implicit behavior.
 
 _Good:_
 
