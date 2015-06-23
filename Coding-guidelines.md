@@ -157,7 +157,7 @@ void function (gint it) {
 
 **Commas, semicolons and spacing**
 
-Please leave white space after a comma or a semicolon, but please do not write any white spaces before them.
+Please leave one white space after a comma or a semicolon, but please do not write any white spaces before them.
 
 _Good:_
 
