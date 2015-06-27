@@ -46,6 +46,7 @@ Contributors
 * Mike Mestnik _(Quake Ⅲ Arena and Tribes 2 bot filtering)_
 * Simon Philips _(Cursor navigation in server list fix)_
 * Luigi Auriemma _(GSlist support)_
+* slashdev _(Segfault fix on server listing emptied by filter)_
 
 
 Translators
