@@ -111,7 +111,11 @@ Please leave a white space before ``if``, ``for`` and ``while`` and the opening 
 Please do not write white space between a function name and the opening left parenthesis.
 Please do not put extra white space inside parenthesis.
 
-Please write a white space to the left and the right of an operator. There is an exception for ``++`` and ``--``.
+Please write a white space to the left and the right of an operator.
+
+There is a special cases with for ``++`` and ``--`` operator because it can be seen as a whole operation (you can write something like ``increment(&a)`` instead of ``a++``), you can't visually distinguish the addition and the affectation since it's all-in-one operation, so please see it as a whole operation.
+
+The idea is to distinguish _condition_, _affectation_, and _operation_ that is not an affectation.
 
 _Good:_
 
@@ -178,6 +182,12 @@ for (i = 0 ;i < max;i++) {
 **Incrementation**
 
 Please write different lines for incrementation and affectation.
+
+For the special `+=` and `++` cases, please write only one affectation per line.
+
+For the `+=` case where we can't distinguish the operation and the affectation, see it primary as an affectation, and secondly as an incrementation, so please put spaces before and after `+=`.
+
+For the `++` case, please see it primary as an operation (see above), so please do not write space before `++`.
 
 _Good:_
 
