@@ -189,7 +189,7 @@ For the `+=` case where we can't distinguish the operation and the affectation, 
 
 For the `++` case, please see it primary as an operation (see above), so please do not write space before `++`.
 
-Also remember that important thing: if `var++` is equivalent to `var += 1`, `*var++` is not equivalent to `*var += 1`, the first means `*(var += 1)`, the second means `(*var) += 1`. If `*var` is a pointer to a `const` type, the second form is not valid.
+Also remember that if `var++` is equivalent to `var += 1`, `*var++` is not equivalent to `*var += 1`, the first means `*(var += 1)`, the second means `(*var) += 1`, first increment the pointer, second increment the value. If `*var` is a pointer to a `const` type, the second form is not valid. It's safe to not write code that have implicit meanings like that.
 
 _Good:_
 
