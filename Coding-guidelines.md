@@ -35,6 +35,19 @@ void function (void) {
 }
 ```
 
+_Very Very Bad:_
+
+```
+void function (void) {
+␣␣gint integer; ⇨ ⇨/* some comment
+ ⇨gchar character;␣␣* here */
+
+␣␣while (test) {
+ ⇨␣␣do_something();
+␣␣}
+}
+```
+
 **Comments**
 
 CPlusPlus-like comments beginning with ``//`` are tolerated.
