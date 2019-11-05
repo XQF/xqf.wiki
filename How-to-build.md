@@ -7,6 +7,13 @@ git clone https://github.com/XQF/xqf.git
 cd xqf
 ```
 
+## Requirements
+for xqf-1.0.6.2  (subject to change, but this should point you in the right direction)
+```
+sudo apt install cmake
+sudo apt install libxml2-dev libminizip-dev libreadline-dev libgeoip-dev libx11-dev zlib1g-dev libgtk2.0-dev intltool debhelper
+```
+
 ## Create a build directory
 
 `cmake` allows out-of-tree compilation, so just create a `build` directory and go inside:
