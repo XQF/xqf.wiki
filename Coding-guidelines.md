@@ -13,8 +13,8 @@ _Good:_
 
 ```
 void function (void) {
- ⇨gint integer;␣␣␣␣/* some comment
- ⇨gchar character;␣␣* here */
+ ⇨gint integer;␣␣␣␣␣// some comments
+ ⇨gchar character;␣␣// here
 
  ⇨while (test) {
  ⇨ ⇨do_something();
@@ -26,8 +26,8 @@ _Bad:_
 
 ```
 void function (void) {
-␣␣gint integer; ⇨ ⇨/* some comment
-␣␣gchar character;␣␣* here */
+␣␣gint integer; ⇨ ⇨ // some comments
+␣␣gchar character;␣␣// here
 
 ␣␣while (test) {
  ⇨ ⇨do_something();
@@ -39,8 +39,8 @@ _Very Very Bad:_
 
 ```
 void function (void) {
-␣␣gint integer; ⇨ ⇨/* some comment
- ⇨gchar character;␣␣* here */
+␣␣gint integer; ⇨ ⇨ // some comments
+ ⇨gchar character;␣␣// here
 
 ␣␣while (test) {
  ⇨␣␣do_something();
