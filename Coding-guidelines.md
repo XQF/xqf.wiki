@@ -11,7 +11,7 @@ Please _never_ mixes tabulations and white spaces for indentation.
 
 _Good:_
 
-```
+```c
 void function (void) {
  ⇨gint integer;␣␣␣␣␣// some comments
  ⇨gchar character;␣␣// here
@@ -24,7 +24,7 @@ void function (void) {
 
 _Bad:_
 
-```
+```c
 void function (void) {
 ␣␣gint integer; ⇨ ⇨ // some comments
 ␣␣gchar character;␣␣// here
@@ -37,7 +37,7 @@ void function (void) {
 
 _Very Very Bad:_
 
-```
+```c
 void function (void) {
 ␣␣gint integer; ⇨ ⇨ // some comments
  ⇨gchar character;␣␣// here
@@ -178,7 +178,7 @@ Please leave one white space after a comma or a semicolon, but please do not wri
 
 _Good:_
 
-```
+```c
 for (i = 0; i < max; i++) {
 	function(i, j, k);
 }
@@ -186,7 +186,7 @@ for (i = 0; i < max; i++) {
 
 _Bad:_
 
-```
+```c
 for (i = 0 ;i < max;i++) {
 	function(i,j ,k);
 }
