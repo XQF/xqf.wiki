@@ -1,24 +1,24 @@
-Creator
--------
+## Creator
 
 * Roman Pozlevich [:email:](mailto:roma(ad)botik.ru) [:dizzy:](http://sf.net/u/roma)
 
 
-Maintainers
------------
+## Maintainers
 
 * Thomas Debesse [:email:](mailto:xqf(ad)illwieckz.net) [:octocat:](http://github.com/illwieckz) [:dizzy:](http://sf.net/u/illwieckz)
-* Artem Vorotnikov [:email:](mailto:artem(ad)vorotnikov.me) [:octocat:](http://github.com/skybon)
 * Jordi Mallach [:email:](mailto:jordi(ad)debian.org) [:octocat:](http://github.com/jmallach) [:dizzy:](http://sf.net/u/jordi)
 * Ludwig Nussel [:email:](mailto:ludwig.nussel(ad)suse.de) [:octocat:](http://github.com/lnussel) [:dizzy:](http://sf.net/u/l-n)
+
+## Former maintainers
+
 * Alex Burger [:email:](mailto:alex_b(ad)users.sf.net) [:dizzy:](http://sf.net/u/alex_b)
 * Bill Adams [:email:](mailto:bill(ad)evilbill.org) [:dizzy:](http://sf.net/u/evilbill)
 
 
-Contributors
-------------
+## Contributors
 
 * Zack Middleton [:email:](mailto:zturtleman(ad)gmail.com) [:octocat:](http://github.com/zturtleman) [:dizzy:](http://sf.net/u/zturtleman) _(Uncountable server query fixes, compilation fix, Travis support)_
+* Artem Vorotnikov [:email:](mailto:artem(ad)vorotnikov.me) [:octocat:](http://github.com/skybon)
 * Arnaud Bonatti [:email:](mailto:arnaud.bonatti(ad)gmail.com) [:octocat:](http://github.com/Obsidien) _(GtkBuilder port)_
 * Jochen Baier [:email:](mailto:email(ad)jochen-baier.de) _(GeoIP, map and server filtering, GTK2 improvement)_
 * Witold Piłat [:email:](mailto:witold.pilat(ad)gmail.com) [:octocat:](http://github.com/aufau) _(Jedi Outcast support improvement)_
@@ -49,8 +49,7 @@ Contributors
 * slashdev _(Segfault fix on server listing emptied by filter)_
 
 
-Translators
------------
+## Translators
 
 * **Catalan**
   - Jordi Mallach [:email:](mailto:jordi(ad)debian.org) [:octocat:](http://github.com/jmallach) [:dizzy:](http://sf.net/u/jordi)
@@ -74,8 +73,7 @@ Translators
   - Jordi Mallach [:email:](mailto:jordi(ad)debian.org) [:octocat:](http://github.com/jmallach) [:dizzy:](http://sf.net/u/jordi)
 
 
-Packagers
----------
+## Packagers
 
 * **Arch Linux** [:link:](https://aur.archlinux.org/packages/xqf) [:link:](https://aur.archlinux.org/packages/xqf-git)
   - Slash Bunny [:email:](mailto:demodevil(ad)gmail.com)
@@ -87,8 +85,7 @@ Packagers
   - Jordi Mallach [:email:](mailto:jordi(ad)debian.org) [:octocat:](http://github.com/jmallach) [:dizzy:](http://sf.net/u/jordi)
 
 
-Special thanks _(report, review, idea, help…)_
-----------------------------------------------
+## Special thanks _(report, review, idea, help…)_
 
 * Gethyn ThomasQuail [:email:](mailto:xylem2020(ad)gmail.com) [:octocat:](https://github.com/Xylemon) _(WON master server suggestion)_
 * Chris Vine [:email:](mailto:chris(ad)cvine.freeserve.co.uk) _(Help on port to GIO)_
