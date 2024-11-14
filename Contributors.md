@@ -3,15 +3,15 @@
 * Roman Pozlevich [:email:](mailto:roma(ad)botik.ru) [:dizzy:](http://sf.net/u/roma)
 
 
-## Maintainer
+## Maintainers
 
 * Thomas Debesse [:email:](mailto:xqf(ad)illwieckz.net) [:octocat:](http://github.com/illwieckz) [:dizzy:](http://sf.net/u/illwieckz)
+* Jordi Mallach [:email:](mailto:jordi(ad)debian.org) [:octocat:](http://github.com/jmallach) [:dizzy:](http://sf.net/u/jordi)
+* Ludwig Nussel [:email:](mailto:ludwig.nussel(ad)suse.de) [:octocat:](http://github.com/lnussel) [:dizzy:](http://sf.net/u/l-n)
 
 
 ## Former maintainers
 
-* Jordi Mallach [:email:](mailto:jordi(ad)debian.org) [:octocat:](http://github.com/jmallach) [:dizzy:](http://sf.net/u/jordi)
-* Ludwig Nussel [:email:](mailto:ludwig.nussel(ad)suse.de) [:octocat:](http://github.com/lnussel) [:dizzy:](http://sf.net/u/l-n)
 * Alex Burger [:email:](mailto:alex_b(ad)users.sf.net) [:dizzy:](http://sf.net/u/alex_b)
 * Bill Adams [:email:](mailto:bill(ad)evilbill.org) [:dizzy:](http://sf.net/u/evilbill)
 
