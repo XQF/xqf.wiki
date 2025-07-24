@@ -4,15 +4,18 @@ XQF supports these games:
 - Alien Arena
 - America's Army
 - Battlefield 1942
+- Cocaine Diesel
 - Call of Duty
 - Call of Duty United Offensive
 - Call of Duty 2
 - Call of Duty 4
+- Call of Duty: World at War
 - D-Day: Normandy
+- DDrace Network
 - Descent3
 - Doom 3
-- Enemy Territory: Legacy
 - Enemy Territory: Quake Wars
+- ET: Legacy
 - Half-Life (old)
 - Half-Life
 - Half-Life 2
@@ -36,6 +39,7 @@ XQF supports these games:
 - Quake 4
 - Quetoo
 - Reaction
+- Rexuiz
 - Return to Castle Wolfenstein
 - Rune
 - Savage
@@ -46,7 +50,6 @@ XQF supports these games:
 - Soldier of Fortune
 - Soldier of Fortune 2
 - Teeworlds
-- TremFusion
 - Tremulous
 - Tremulous GPP
 - Tribes 2
@@ -57,6 +60,7 @@ XQF supports these games:
 - Unvanquished
 - Urban Terror
 - Voyager Elite Force
+- Warfork
 - Warsow
 - Wolfenstein: Enemy Territory
 - World of Padman
